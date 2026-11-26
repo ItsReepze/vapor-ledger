@@ -1,5 +1,7 @@
 # Vapor Ledger for Steam
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A1V5217ABV)
+
 A free browser extension that shows what your Steam account really looks like:
 how much you spent, how much you played, what each hour cost you, how big
 your pile of shame is, what your inventory is worth and whether the market
